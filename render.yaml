@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: verify-page
+    env: static
+    staticPublishPath: .
